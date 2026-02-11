@@ -1,4 +1,4 @@
-package Class;
+package src.Class;
 public class Pattern {
     public static void main(String[] args) {
         int n = 5;
